@@ -2,9 +2,6 @@
 
 class Book:
     def __init__(self, title, page_count):
-    
-class Book:
-    def __init__(self, title, page_count):
         self.title = title
         self.page_count = page_count
 
@@ -24,11 +21,10 @@ class Book:
 
         book = Book("Python Programming", 200)
 
-print(book.title)
-print(book.page_count)
+# print(Book.title)
+# print(book.page_count)
 
-book.turn_page()
+# book.turn_page()
 
-    pass
-    
+  
         

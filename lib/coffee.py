@@ -17,7 +17,7 @@ class Coffee:
             print("size must be Small, Medium, or Large")
 
     def tip(self):
-        print("This coffee is great, here's a tip!")
+        print("This coffee is great, here’s a tip!")
         self.price += 1
 
 
@@ -29,5 +29,3 @@ print(coffee.price)
 coffee.tip()
 
 print(coffee.price)
-
-    pass
